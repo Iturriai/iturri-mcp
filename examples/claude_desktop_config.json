@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "iturri": {
+      "type": "http",
+      "url": "https://iturri.ai/mcp",
+      "headers": { "Authorization": "Bearer <membership token — optional>" }
+    }
+  }
+}
